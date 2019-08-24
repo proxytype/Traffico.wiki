@@ -8,7 +8,7 @@ You can dig more and see all the reference domains requested from the original w
 
 
 ### Paranoid Mode
-Experiential mode, the idea behind is very simple, the number of reference sites beside the original site that requested, more reference sites more you expose for 3rd parties who will try to collect information about you.   
+Experiential mode, the number of reference sites beside the original site that requested, more reference sites more you expose to 3rd parties who will try to collect information about you.   
 
 ### Media Types (supported by Chrome):
 
