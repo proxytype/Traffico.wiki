@@ -2,6 +2,6 @@ Monitor the requests from all tabs to remote servers, counting the requests for 
 
 ![alt text](https://raw.githubusercontent.com/proxytype/Traffico/master/wiki/dashboard-wiki1.png)
 
-### Media Types (supported by chrome):
+### Media Types (supported by Chrome):
 
 "main_frame", "sub_frame", "stylesheet", "script", "image", "font", "object", "xmlhttprequest", "ping", "csp_report", "media", "websocket", or "other"
