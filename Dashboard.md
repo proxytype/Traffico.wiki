@@ -2,6 +2,9 @@ Monitor the requests from all tabs to remote servers, counting the requests for 
 
 ![alt text](https://raw.githubusercontent.com/proxytype/Traffico/master/wiki/dashboard-wiki1.png)
 
+### Paranoid Mode
+Experiential mode, the idea behind is very simple, the number of reference sites beside the original site that requested, more reference sites more you expose for 3rd parties who will try to collect information about you.   
+
 ### Media Types (supported by Chrome):
 
 "main_frame", "sub_frame", "stylesheet", "script", "image", "font", "object", "xmlhttprequest", "ping", "csp_report", "media", "websocket", or "other"
