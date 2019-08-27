@@ -8,4 +8,4 @@ You can dig more and see all the reference domains requested from the original w
 
 
 ### Paranoid Mode
-Experiential mode, the number of reference sites beside the original site that requested, more reference sites more you expose to 3rd parties who will try to collect information about you.   
+Experimental mode, the number of reference sites beside the original site that requested, more reference sites more you expose to 3rd parties who will try to collect information about you.   
