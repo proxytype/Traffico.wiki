@@ -7,7 +7,7 @@ filters can supervise requests, tabs and cookies, each filter can support differ
 Disabling the filter by clicking the status icon.
 
 ### Block All
-When "block all" checked, all requested media will be blocked, you can also filter specific media how supported by Google Chrome.
+When "block all" checked, all requested media will be blocked, you can also filter specific media supported by Google Chrome.
 > "main_frame", "sub_frame", "stylesheet", "script", "image", "font", "object", "xmlhttprequest", "ping", "csp_report", "media", "websocket", or "other"
 
 ### Delete Cookie
