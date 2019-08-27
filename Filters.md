@@ -4,7 +4,7 @@ filters supervise the requests, tabs and cookies, each filter can support differ
 ![alt text](https://raw.githubusercontent.com/proxytype/Traffico/master/wiki/filters-wiki1.png)
 
 ### Enable/Disable Filter
-you can disable the filter by clicking the status icon.
+Disabling the filter by clicking the status icon.
 
 ### Block All
 When "block all" checked, all requested media will be blocked, you can also filter specific media how supported by Google Chrome.
