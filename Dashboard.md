@@ -9,7 +9,3 @@ You can dig more and see all the reference domains requested from the original w
 
 ### Paranoid Mode
 Experiential mode, the number of reference sites beside the original site that requested, more reference sites more you expose to 3rd parties who will try to collect information about you.   
-
-### Media Types (supported by Chrome):
-
-"main_frame", "sub_frame", "stylesheet", "script", "image", "font", "object", "xmlhttprequest", "ping", "csp_report", "media", "websocket", or "other"
